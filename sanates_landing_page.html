@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sanates Parfum</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet">
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Montserrat', sans-serif;
+    background-color: #0f0f0f;
+    color: #fff;
+    line-height: 1.6;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+}
+
+header {
+    height: 100vh;
+    background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+    url('https://cdn.spellsmell.ru/public-image/d915b9ac-fc04-11ee-bd66-0242ac030003.webp') center/cover no-repeat;
+    display: flex;
+    align-items: center;
+    text-align: center;
+}
+
+.hero-content h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 60px;
+    margin-bottom: 20px;
+}
+
+.hero-content p {
+    font-size: 20px;
+    margin-bottom: 30px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 15px 35px;
+    background: gold;
+    color: black;
+    text-decoration: none;
+    font-weight: 500;
+    border-radius: 30px;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: white;
+}
+
+section {
+    padding: 100px 0;
+}
+
+h2 {
+    text-align: center;
+    font-family: 'Playfair Display', serif;
+    font-size: 40px;
+    margin-bottom: 50px;
+}
+
+.about {
+    text-align: center;
+    max-width: 800px;
+    margin: auto;
+    font-size: 18px;
+}
+
+.products {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 30px;
+}
+
+.card {
+    background: #1a1a1a;
+    padding: 30px;
+    border-radius: 20px;
+    text-align: center;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    background: #222;
+}
+
+.card h3 {
+    margin-bottom: 15px;
+    font-family: 'Playfair Display', serif;
+}
+
+.price {
+    margin: 15px 0;
+    font-size: 20px;
+    color: gold;
+}
+
+.features {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    text-align: center;
+    gap: 20px;
+}
+
+.feature {
+    flex: 1 1 200px;
+}
+
+.cta {
+    text-align: center;
+    background: #1a1a1a;
+}
+
+footer {
+    text-align: center;
+    padding: 30px 0;
+    background: #000;
+    font-size: 14px;
+    color: #aaa;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="container hero-content">
+        <h1>Sanates</h1>
+        <p>Аромат, который запоминается раньше, чем ваше имя</p>
+        <a href="https://www.wildberries.ru/brands/sanates" class="btn">Выбрать аромат</a>
+    </div>
+</header>
+
+<section>
+    <div class="container">
+        <h2>О бренде</h2>
+        <div class="about">
+            Мы создаём нишевые ароматы с высокой концентрацией масел.
+            Стойкость до 12 часов, премиальная упаковка и безупречный характер каждого флакона.
+        </div>
+    </div>
+</section>
+
+<section id="products">
+    <div class="container">
+        <h2>Коллекция</h2>
+        <div class="products">
+
+            <div class="card">
+                <h3>Midnight Oud</h3>
+                <p>Уд, амбра, ваниль</p>
+                <div class="price">4 990 ₽</div>
+                <a href="https://www.wildberries.ru/brands/sanates" class="btn">Купить</a>
+            </div>
+
+            <div class="card">
+                <h3>White Musk</h3>
+                <p>Мускус, жасмин, пудровые ноты</p>
+                <div class="price">4 490 ₽</div>
+                <a href="https://www.wildberries.ru/brands/sanates" class="btn">Купить</a>
+            </div>
+
+            <div class="card">
+                <h3>Amber Noir</h3>
+                <p>Амбра, кожа, специи</p>
+                <div class="price">5 290 ₽</div>
+                <a href="https://www.wildberries.ru/brands/sanates" class="btn">Купить</a>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<section>
+    <div class="container">
+        <h2>Почему выбирают нас</h2>
+        <div class="features">
+            <div class="feature">
+                🔥 Стойкость 8–12 часов
+            </div>
+            <div class="feature">
+                🌿 Натуральные компоненты
+            </div>
+            <div class="feature">
+                🎁 Идеально для подарка
+            </div>
+            <div class="feature">
+                🚚 Быстрая доставка
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="cta">
+    <div class="container">
+        <h2>Скидка 15% на первый заказ</h2>
+        <p style="margin-bottom:30px;">Промокод: AROMA15</p>
+        <a href="https://www.wildberries.ru/brands/sanates" class="btn">Заказать со скидкой</a>
+    </div>
+</section>
+
+<footer>
+    © 2026 Sanates Parfum | Instagram • Telegram • WhatsApp
+</footer>
+
+</body>
+</html>
